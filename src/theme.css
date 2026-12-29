@@ -1,0 +1,4 @@
+/* Theme entry for the preview: the fonts, the theme and the kit's on-dark variant. */
+@import "./styles/fonts.css";
+@import "./styles/theme.css";
+@import "./kit/sources.css";

@@ -1,0 +1,6 @@
+/* Imported by the app after tailwindcss, so Tailwind generates the classes the kit's components use. */
+@source "./";
+
+/* on-dark: styles for components placed on a dark surface (Section surfaces inverse, brand-strong, teal, umber).
+   A light surface nested inside a dark one switches back. */
+@custom-variant on-dark (&:where([data-tone="dark"], [data-tone="dark"] *):not(:where([data-tone="dark"] [data-tone="light"], [data-tone="dark"] [data-tone="light"] *)));

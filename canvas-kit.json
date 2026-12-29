@@ -1,0 +1,544 @@
+{
+  "format": 1,
+  "name": "Alloy Kit",
+  "version": "2.0.0",
+  "description": "The components and page sections of the Alloy starter design system.",
+  "figmaStarter": "https://www.figma.com/design/UpUGYBNCHVcpzHsrxLiPIO/Design-System",
+  "components": [
+    {
+      "name": "Section"
+    },
+    {
+      "name": "SectionHeader"
+    },
+    {
+      "name": "Heading"
+    },
+    {
+      "name": "Eyebrow"
+    },
+    {
+      "name": "Button"
+    },
+    {
+      "name": "Icon"
+    },
+    {
+      "name": "Media"
+    },
+    {
+      "name": "Card"
+    },
+    {
+      "name": "Carousel"
+    },
+    {
+      "name": "Tabs"
+    },
+    {
+      "name": "Accordion"
+    },
+    {
+      "name": "Input"
+    },
+    {
+      "name": "Textarea"
+    },
+    {
+      "name": "Select"
+    },
+    {
+      "name": "Checkbox"
+    },
+    {
+      "name": "Radio"
+    },
+    {
+      "name": "Toggle"
+    },
+    {
+      "name": "Badge"
+    },
+    {
+      "name": "Tag"
+    },
+    {
+      "name": "Avatar"
+    },
+    {
+      "name": "Divider"
+    },
+    {
+      "name": "Breadcrumb"
+    },
+    {
+      "name": "Pagination"
+    },
+    {
+      "name": "DropdownMenu"
+    },
+    {
+      "name": "Alert"
+    },
+    {
+      "name": "Tooltip"
+    },
+    {
+      "name": "Modal"
+    },
+    {
+      "name": "Reveal"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "SiteHeader",
+      "figma": "Header / Navigation",
+      "path": "src/kit/layout/SiteHeader.tsx",
+      "variations": [
+        "standard",
+        "sticky",
+        "transparent"
+      ]
+    },
+    {
+      "name": "SiteFooter",
+      "figma": "Footer",
+      "path": "src/kit/layout/SiteFooter.tsx",
+      "variations": [
+        "standard",
+        "minimal",
+        "newsletter"
+      ]
+    },
+    {
+      "name": "Hero",
+      "figma": "Hero",
+      "variations": [
+        "full-width",
+        "split",
+        "compact",
+        "email",
+        "stats"
+      ]
+    },
+    {
+      "name": "PageHeader",
+      "figma": "Page Header",
+      "variations": [
+        "left",
+        "centered"
+      ]
+    },
+    {
+      "name": "PromotionalBanner",
+      "figma": "Promotional Banner",
+      "variations": [
+        "announcement",
+        "section",
+        "countdown"
+      ]
+    },
+    {
+      "name": "MediaText",
+      "figma": "Media & Text",
+      "variations": [
+        "image-left",
+        "image-right",
+        "stacked"
+      ]
+    },
+    {
+      "name": "TextBlock",
+      "figma": "Text Block",
+      "variations": [
+        "single",
+        "two-column",
+        "centered",
+        "large-lead",
+        "pull-quote"
+      ]
+    },
+    {
+      "name": "Spotlight",
+      "figma": "Spotlight",
+      "variations": [
+        "split",
+        "full-bleed",
+        "stat",
+        "icon-grid"
+      ]
+    },
+    {
+      "name": "Quote",
+      "figma": "Quote",
+      "variations": [
+        "standard",
+        "large",
+        "photo",
+        "rotating"
+      ]
+    },
+    {
+      "name": "TimelineSteps",
+      "figma": "Timeline / Steps",
+      "variations": [
+        "horizontal",
+        "vertical",
+        "history",
+        "process"
+      ]
+    },
+    {
+      "name": "Accordion",
+      "figma": "Accordion",
+      "variations": [
+        "single",
+        "multiple",
+        "numbered",
+        "icons"
+      ]
+    },
+    {
+      "name": "Faq",
+      "figma": "FAQ",
+      "variations": [
+        "single",
+        "two-column",
+        "search",
+        "tabs"
+      ]
+    },
+    {
+      "name": "Image",
+      "figma": "Image",
+      "variations": [
+        "single",
+        "slider",
+        "grid",
+        "masonry",
+        "lightbox"
+      ]
+    },
+    {
+      "name": "Video",
+      "figma": "Video",
+      "variations": [
+        "embed",
+        "self-hosted",
+        "thumbnail",
+        "ambient",
+        "takeover"
+      ]
+    },
+    {
+      "name": "Carousel",
+      "figma": "Carousel",
+      "variations": [
+        "standard",
+        "peek",
+        "full-width",
+        "content"
+      ]
+    },
+    {
+      "name": "Cards",
+      "figma": "Cards",
+      "variations": [
+        "three-column",
+        "dynamic",
+        "horizontal",
+        "featured",
+        "four-column"
+      ]
+    },
+    {
+      "name": "IconGrid",
+      "figma": "Icon Grid",
+      "variations": [
+        "three-column",
+        "four-column",
+        "two-column",
+        "with-links",
+        "dividers"
+      ]
+    },
+    {
+      "name": "Columns",
+      "figma": "Columns",
+      "variations": [
+        "two",
+        "three",
+        "four",
+        "mixed",
+        "dividers"
+      ]
+    },
+    {
+      "name": "Portfolio",
+      "figma": "Portfolio",
+      "variations": [
+        "grid",
+        "filtered",
+        "masonry",
+        "case-study",
+        "featured"
+      ]
+    },
+    {
+      "name": "Statistics",
+      "figma": "Statistics",
+      "variations": [
+        "grid",
+        "icons",
+        "count-up",
+        "progress",
+        "callout"
+      ]
+    },
+    {
+      "name": "Chart",
+      "figma": "Chart",
+      "variations": [
+        "bar",
+        "line",
+        "donut",
+        "progress",
+        "comparison"
+      ]
+    },
+    {
+      "name": "Table",
+      "figma": "Table",
+      "variations": [
+        "standard",
+        "responsive",
+        "sortable",
+        "striped",
+        "sticky"
+      ]
+    },
+    {
+      "name": "BentoGrid",
+      "figma": "Bento Grid",
+      "variations": [
+        "grid",
+        "featured",
+        "mixed",
+        "media",
+        "stats"
+      ]
+    },
+    {
+      "name": "Comparison",
+      "figma": "Comparison",
+      "variations": [
+        "matrix",
+        "columns",
+        "tiers",
+        "before-after",
+        "toggle"
+      ]
+    },
+    {
+      "name": "Testimonials",
+      "figma": "Testimonials",
+      "variations": [
+        "grid",
+        "carousel",
+        "featured",
+        "ratings",
+        "masonry",
+        "video"
+      ]
+    },
+    {
+      "name": "Logos",
+      "figma": "Logos",
+      "variations": [
+        "grid",
+        "marquee",
+        "names",
+        "slider"
+      ]
+    },
+    {
+      "name": "CustomerStories",
+      "figma": "Customer Stories",
+      "variations": [
+        "card-grid",
+        "featured",
+        "stats",
+        "video",
+        "case-study"
+      ]
+    },
+    {
+      "name": "CallToAction",
+      "figma": "Call to Action",
+      "variations": [
+        "banner",
+        "split",
+        "centered",
+        "inline",
+        "email"
+      ]
+    },
+    {
+      "name": "NewsletterSignup",
+      "figma": "Newsletter Signup",
+      "variations": [
+        "inline",
+        "card",
+        "incentive",
+        "strip",
+        "modal"
+      ]
+    },
+    {
+      "name": "Form",
+      "figma": "Form",
+      "variations": [
+        "contact",
+        "contact-page",
+        "wizard",
+        "sidebar",
+        "full-width",
+        "conditional"
+      ]
+    },
+    {
+      "name": "Pricing",
+      "figma": "Pricing",
+      "variations": [
+        "two-tier",
+        "three-tier",
+        "billing-toggle",
+        "comparison-table",
+        "custom-quote"
+      ]
+    },
+    {
+      "name": "BlogNewsArchive",
+      "figma": "Blog / News Archive",
+      "variations": [
+        "grid",
+        "list",
+        "featured",
+        "sidebar",
+        "masonry"
+      ]
+    },
+    {
+      "name": "EventsArchive",
+      "figma": "Events Archive",
+      "variations": [
+        "calendar",
+        "list",
+        "cards",
+        "rsvp"
+      ]
+    },
+    {
+      "name": "TeamArchive",
+      "figma": "Team Archive",
+      "variations": [
+        "photo-grid",
+        "list",
+        "social",
+        "filter",
+        "bio-card"
+      ]
+    },
+    {
+      "name": "JobListing",
+      "figma": "Job Listing",
+      "variations": [
+        "list",
+        "filters",
+        "cards",
+        "expandable",
+        "apply"
+      ]
+    },
+    {
+      "name": "SearchResults",
+      "figma": "Search Results",
+      "variations": [
+        "list",
+        "facets",
+        "grouped",
+        "suggested"
+      ]
+    },
+    {
+      "name": "TabbedContent",
+      "figma": "Tabbed Content",
+      "variations": [
+        "horizontal",
+        "vertical",
+        "pill",
+        "underline",
+        "icons"
+      ]
+    },
+    {
+      "name": "ModalOverlay",
+      "figma": "Modal / Overlay",
+      "variations": [
+        "dialog",
+        "full-screen",
+        "drawer",
+        "video",
+        "confirmation"
+      ]
+    },
+    {
+      "name": "Map",
+      "figma": "Map",
+      "variations": [
+        "single",
+        "list",
+        "hero",
+        "grid"
+      ]
+    },
+    {
+      "name": "AlertNotification",
+      "figma": "Alert / Notification",
+      "variations": [
+        "inline",
+        "banner"
+      ]
+    },
+    {
+      "name": "IframeEmbed",
+      "figma": "iFrame Embed",
+      "variations": [
+        "responsive",
+        "full-width",
+        "fixed-height",
+        "loading"
+      ]
+    },
+    {
+      "name": "CookieConsent",
+      "figma": "Cookie Consent",
+      "variations": [
+        "top-bar",
+        "bottom-bar",
+        "modal",
+        "preferences"
+      ]
+    },
+    {
+      "name": "SocialShare",
+      "figma": "Social Share",
+      "variations": [
+        "inline",
+        "floating",
+        "counts"
+      ]
+    }
+  ]
+}
