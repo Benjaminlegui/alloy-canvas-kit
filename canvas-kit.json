@@ -18,7 +18,8 @@
       "name": "Eyebrow"
     },
     {
-      "name": "Button"
+      "name": "Button",
+      "figma": "Button"
     },
     {
       "name": "Icon"
@@ -27,7 +28,8 @@
       "name": "Media"
     },
     {
-      "name": "Card"
+      "name": "Card",
+      "figma": "Card"
     },
     {
       "name": "Carousel"
@@ -39,7 +41,8 @@
       "name": "Accordion"
     },
     {
-      "name": "Input"
+      "name": "Input",
+      "figma": "Input"
     },
     {
       "name": "Textarea"
